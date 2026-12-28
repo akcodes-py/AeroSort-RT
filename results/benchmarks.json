@@ -1,0 +1,201 @@
+{
+  "pytorch": {
+    "dataset": {
+      "num_cams": 4,
+      "num_frames_per_cam": 120,
+      "total_frames": 480,
+      "resolution": "1280x720"
+    },
+    "pytorch_cpu_fp32_b1": {
+      "device": "cpu",
+      "batch_size": 1,
+      "measured_batches": 36,
+      "fps": 9.06,
+      "latency_ms": {
+        "mean": 110.378,
+        "p50": 108.237,
+        "p95": 122.81,
+        "p99": 145.974
+      },
+      "stage_mean_ms": {
+        "preprocess_cpu": 11.211,
+        "inference": 98.836,
+        "postprocess_cpu": 0.331
+      }
+    },
+    "pytorch_gpu_fp32_b1": {
+      "device": "cuda",
+      "batch_size": 1,
+      "measured_batches": 464,
+      "fps": 23.1,
+      "latency_ms": {
+        "mean": 43.295,
+        "p50": 41.032,
+        "p95": 59.006,
+        "p99": 65.258
+      },
+      "stage_mean_ms": {
+        "preprocess_cpu": 11.162,
+        "inference": 31.118,
+        "postprocess_cpu": 1.014
+      }
+    },
+    "pytorch_gpu_fp32_b4": {
+      "device": "cuda",
+      "batch_size": 4,
+      "measured_batches": 112,
+      "fps": 47.54,
+      "latency_ms": {
+        "mean": 84.139,
+        "p50": 80.678,
+        "p95": 102.561,
+        "p99": 111.205
+      },
+      "stage_mean_ms": {
+        "preprocess_cpu": 47.11,
+        "inference": 33.936,
+        "postprocess_cpu": 3.092
+      }
+    }
+  },
+  "cpp_tensorrt": {
+    "cpp_sync_pageable_fp16_b1": {
+      "mode": "sync_pageable",
+      "engine": "models/yolov8n_b1_fp16.engine",
+      "batch_size": 1,
+      "total_frames": 480,
+      "wall_time_ms": 2302.057,
+      "fps": 208.509,
+      "latency_ms": {
+        "mean": 4.789,
+        "p50": 4.649,
+        "p95": 5.405,
+        "p99": 6.585
+      },
+      "timestep_wall_ms": {
+        "mean": 19.183,
+        "p50": 18.692,
+        "p95": 21.308,
+        "p99": 26.087
+      },
+      "vram_used_mib": 864.45,
+      "diverter_triggers": 68,
+      "sla_pass_rate_pct": 100.0
+    },
+    "cpp_sync_pinned_fp16_b1": {
+      "mode": "sync_pinned",
+      "engine": "models/yolov8n_b1_fp16.engine",
+      "batch_size": 1,
+      "total_frames": 480,
+      "wall_time_ms": 2268.686,
+      "fps": 211.576,
+      "latency_ms": {
+        "mean": 4.719,
+        "p50": 4.482,
+        "p95": 5.281,
+        "p99": 8.114
+      },
+      "timestep_wall_ms": {
+        "mean": 18.905,
+        "p50": 18.088,
+        "p95": 20.864,
+        "p99": 31.608
+      },
+      "vram_used_mib": 864.45,
+      "diverter_triggers": 68,
+      "sla_pass_rate_pct": 100.0
+    },
+    "cpp_sync_pinned_fp32_b1": {
+      "mode": "sync_pinned",
+      "engine": "models/yolov8n_b1_fp32.engine",
+      "batch_size": 1,
+      "total_frames": 480,
+      "wall_time_ms": 3171.231,
+      "fps": 151.361,
+      "latency_ms": {
+        "mean": 6.599,
+        "p50": 6.538,
+        "p95": 7.073,
+        "p99": 7.735
+      },
+      "timestep_wall_ms": {
+        "mean": 26.426,
+        "p50": 26.201,
+        "p95": 28.163,
+        "p99": 30.708
+      },
+      "vram_used_mib": 866.45,
+      "diverter_triggers": 68,
+      "sla_pass_rate_pct": 100.0
+    },
+    "cpp_async_streams_fp16_b1": {
+      "mode": "async_streams",
+      "engine": "models/yolov8n_b1_fp16.engine",
+      "batch_size": 1,
+      "total_frames": 480,
+      "wall_time_ms": 2153.232,
+      "fps": 222.921,
+      "latency_ms": {
+        "mean": 4.398,
+        "p50": 4.302,
+        "p95": 5.002,
+        "p99": 5.327
+      },
+      "timestep_wall_ms": {
+        "mean": 17.943,
+        "p50": 17.465,
+        "p95": 20.162,
+        "p99": 21.968
+      },
+      "vram_used_mib": 960.45,
+      "diverter_triggers": 68,
+      "sla_pass_rate_pct": 100.0
+    },
+    "cpp_cuda_graph_fp16_b1": {
+      "mode": "cuda_graph",
+      "engine": "models/yolov8n_b1_fp16.engine",
+      "batch_size": 1,
+      "total_frames": 480,
+      "wall_time_ms": 1998.818,
+      "fps": 240.142,
+      "latency_ms": {
+        "mean": 4.082,
+        "p50": 4.064,
+        "p95": 4.752,
+        "p99": 4.935
+      },
+      "timestep_wall_ms": {
+        "mean": 16.656,
+        "p50": 16.445,
+        "p95": 19.411,
+        "p99": 19.656
+      },
+      "vram_used_mib": 966.45,
+      "diverter_triggers": 68,
+      "sla_pass_rate_pct": 100.0
+    },
+    "cpp_cuda_graph_fp16_b4": {
+      "mode": "cuda_graph",
+      "engine": "models/yolov8n_b4_fp16.engine",
+      "batch_size": 4,
+      "total_frames": 480,
+      "wall_time_ms": 1599.795,
+      "fps": 300.038,
+      "latency_ms": {
+        "mean": 13.308,
+        "p50": 13.046,
+        "p95": 15.52,
+        "p99": 15.651
+      },
+      "timestep_wall_ms": {
+        "mean": 13.331,
+        "p50": 13.07,
+        "p95": 15.562,
+        "p99": 15.672
+      },
+      "vram_used_mib": 914.45,
+      "diverter_triggers": 68,
+      "sla_pass_rate_pct": 86.765
+    }
+  }
+}

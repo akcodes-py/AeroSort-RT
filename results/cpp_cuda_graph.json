@@ -1,0 +1,23 @@
+{
+  "mode": "cuda_graph",
+  "engine": "models/yolov8n_b1_fp16.engine",
+  "batch_size": 1,
+  "total_frames": 480,
+  "wall_time_ms": 1998.818,
+  "fps": 240.142,
+  "latency_ms": {
+    "mean": 4.082,
+    "p50": 4.064,
+    "p95": 4.752,
+    "p99": 4.935
+  },
+  "timestep_wall_ms": {
+    "mean": 16.656,
+    "p50": 16.445,
+    "p95": 19.411,
+    "p99": 19.656
+  },
+  "vram_used_mib": 966.450,
+  "diverter_triggers": 68,
+  "sla_pass_rate_pct": 100.000
+}

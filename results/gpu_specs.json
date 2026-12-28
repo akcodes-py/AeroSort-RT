@@ -1,0 +1,22 @@
+{
+  "name": "NVIDIA GeForce GTX 1650",
+  "compute_capability": "7.5",
+  "sm_count": 14,
+  "cuda_cores_per_sm": 64,
+  "total_cuda_cores": 896,
+  "has_tensor_cores": false,
+  "total_global_mem_bytes": 4294705152,
+  "total_global_mem_mib": 4095.75,
+  "shared_mem_per_block_bytes": 49152,
+  "shared_mem_per_sm_bytes": 65536,
+  "regs_per_block": 65536,
+  "warp_size": 32,
+  "max_threads_per_block": 1024,
+  "max_threads_per_sm": 1024,
+  "l2_cache_bytes": 1048576,
+  "memory_bus_width_bits": 128,
+  "memory_clock_khz": 6001000,
+  "core_clock_khz": 1515000,
+  "theoretical_peak_bandwidth_gbs": 192.03,
+  "theoretical_peak_fp32_tflops": 2.71
+}

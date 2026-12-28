@@ -1,0 +1,178 @@
+﻿Collecting data...
+Generating 'C:\Users\pkbros\AppData\Local\Temp\nsys-report-eafb.qdstrm'
+
+[1/7] [0%                          ] cuda_graph.nsys-rep
+[1/7] [0%                          ] cuda_graph.nsys-rep
+[1/7] [=================72%        ] cuda_graph.nsys-rep
+[1/7] [===================81%      ] cuda_graph.nsys-rep
+[1/7] [========================100%] cuda_graph.nsys-rep
+[1/7] [========================100%] cuda_graph.nsys-rep
+
+[2/7] [0%                          ] cuda_graph.sqlite
+[2/7] [1%                          ] cuda_graph.sqlite
+[2/7] [2%                          ] cuda_graph.sqlite
+[2/7] [3%                          ] cuda_graph.sqlite
+[2/7] [4%                          ] cuda_graph.sqlite
+[2/7] [5%                          ] cuda_graph.sqlite
+[2/7] [6%                          ] cuda_graph.sqlite
+[2/7] [7%                          ] cuda_graph.sqlite
+[2/7] [8%                          ] cuda_graph.sqlite
+[2/7] [9%                          ] cuda_graph.sqlite
+[2/7] [10%                         ] cuda_graph.sqlite
+[2/7] [11%                         ] cuda_graph.sqlite
+[2/7] [12%                         ] cuda_graph.sqlite
+[2/7] [13%                         ] cuda_graph.sqlite
+[2/7] [14%                         ] cuda_graph.sqlite
+[2/7] [=15%                        ] cuda_graph.sqlite
+[2/7] [=16%                        ] cuda_graph.sqlite
+[2/7] [=17%                        ] cuda_graph.sqlite
+[2/7] [==18%                       ] cuda_graph.sqlite
+[2/7] [==19%                       ] cuda_graph.sqlite
+[2/7] [==20%                       ] cuda_graph.sqlite
+[2/7] [==21%                       ] cuda_graph.sqlite
+[2/7] [===22%                      ] cuda_graph.sqlite
+[2/7] [===23%                      ] cuda_graph.sqlite
+[2/7] [===24%                      ] cuda_graph.sqlite
+[2/7] [====25%                     ] cuda_graph.sqlite
+[2/7] [====26%                     ] cuda_graph.sqlite
+[2/7] [====27%                     ] cuda_graph.sqlite
+[2/7] [====28%                     ] cuda_graph.sqlite
+[2/7] [=====29%                    ] cuda_graph.sqlite
+[2/7] [=====30%                    ] cuda_graph.sqlite
+[2/7] [=====31%                    ] cuda_graph.sqlite
+[2/7] [=====32%                    ] cuda_graph.sqlite
+[2/7] [======33%                   ] cuda_graph.sqlite
+[2/7] [======34%                   ] cuda_graph.sqlite
+[2/7] [======35%                   ] cuda_graph.sqlite
+[2/7] [=======36%                  ] cuda_graph.sqlite
+[2/7] [=======37%                  ] cuda_graph.sqlite
+[2/7] [=======38%                  ] cuda_graph.sqlite
+[2/7] [=======39%                  ] cuda_graph.sqlite
+[2/7] [========40%                 ] cuda_graph.sqlite
+[2/7] [========41%                 ] cuda_graph.sqlite
+[2/7] [========42%                 ] cuda_graph.sqlite
+[2/7] [=========43%                ] cuda_graph.sqlite
+[2/7] [=========44%                ] cuda_graph.sqlite
+[2/7] [=========45%                ] cuda_graph.sqlite
+[2/7] [=========46%                ] cuda_graph.sqlite
+[2/7] [==========47%               ] cuda_graph.sqlite
+[2/7] [==========48%               ] cuda_graph.sqlite
+[2/7] [==========49%               ] cuda_graph.sqlite
+[2/7] [===========50%              ] cuda_graph.sqlite
+[2/7] [===========51%              ] cuda_graph.sqlite
+[2/7] [===========52%              ] cuda_graph.sqlite
+[2/7] [===========53%              ] cuda_graph.sqlite
+[2/7] [============54%             ] cuda_graph.sqlite
+[2/7] [============55%             ] cuda_graph.sqlite
+[2/7] [============56%             ] cuda_graph.sqlite
+[2/7] [============57%             ] cuda_graph.sqlite
+[2/7] [=============58%            ] cuda_graph.sqlite
+[2/7] [=============59%            ] cuda_graph.sqlite
+[2/7] [=============60%            ] cuda_graph.sqlite
+[2/7] [==============61%           ] cuda_graph.sqlite
+[2/7] [==============62%           ] cuda_graph.sqlite
+[2/7] [==============63%           ] cuda_graph.sqlite
+[2/7] [==============64%           ] cuda_graph.sqlite
+[2/7] [===============65%          ] cuda_graph.sqlite
+[2/7] [===============66%          ] cuda_graph.sqlite
+[2/7] [===============67%          ] cuda_graph.sqlite
+[2/7] [================68%         ] cuda_graph.sqlite
+[2/7] [================69%         ] cuda_graph.sqlite
+[2/7] [================70%         ] cuda_graph.sqlite
+[2/7] [================71%         ] cuda_graph.sqlite
+[2/7] [=================72%        ] cuda_graph.sqlite
+[2/7] [=================73%        ] cuda_graph.sqlite
+[2/7] [=================74%        ] cuda_graph.sqlite
+[2/7] [==================75%       ] cuda_graph.sqlite
+[2/7] [==================76%       ] cuda_graph.sqlite
+[2/7] [==================77%       ] cuda_graph.sqlite
+[2/7] [==================78%       ] cuda_graph.sqlite
+[2/7] [===================79%      ] cuda_graph.sqlite
+[2/7] [===================80%      ] cuda_graph.sqlite
+[2/7] [===================81%      ] cuda_graph.sqlite
+[2/7] [===================82%      ] cuda_graph.sqlite
+[2/7] [====================83%     ] cuda_graph.sqlite
+[2/7] [====================84%     ] cuda_graph.sqlite
+[2/7] [====================85%     ] cuda_graph.sqlite
+[2/7] [=====================86%    ] cuda_graph.sqlite
+[2/7] [=====================87%    ] cuda_graph.sqlite
+[2/7] [=====================88%    ] cuda_graph.sqlite
+[2/7] [=====================89%    ] cuda_graph.sqlite
+[2/7] [======================90%   ] cuda_graph.sqlite
+[2/7] [======================91%   ] cuda_graph.sqlite
+[2/7] [======================92%   ] cuda_graph.sqlite
+[2/7] [=======================93%  ] cuda_graph.sqlite
+[2/7] [=======================94%  ] cuda_graph.sqlite
+[2/7] [=======================95%  ] cuda_graph.sqlite
+[2/7] [=======================96%  ] cuda_graph.sqlite
+[2/7] [========================97% ] cuda_graph.sqlite
+[2/7] [========================98% ] cuda_graph.sqlite
+[2/7] [========================99% ] cuda_graph.sqlite
+[2/7] [========================100%] cuda_graph.sqlite
+[2/7] [========================100%] cuda_graph.sqlite
+[3/7] Executing 'nvtx_sum' stats report
+[4/7] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls  Avg (ns)   Med (ns)   Min (ns)  Max (ns)   StdDev (ns)                Name               
+ --------  ---------------  ---------  ---------  ---------  --------  ---------  -----------  ---------------------------------
+     36.2        308023905        143  2154013.3   548291.0      2104   10797752    2973489.2  cudaStreamSynchronize            
+     32.7        278378726         81  3436774.4     2284.0       951  273997119   30438219.5  cudaFree                         
+     12.1        102997977       1339    76921.6    12314.0      1422   25966733    1039664.9  cudaLaunchKernel                 
+      5.0         42624201        128   333001.6   314417.0    281655     529846      49857.1  cudaGraphLaunch_v10000           
+      3.4         29297489         44   665852.0   779926.0    122222    1493506     383808.7  cuModuleLoadData                 
+      2.4         20828804       1300    16022.2    11191.0       962     239475      21975.2  cuLaunchKernel                   
+      1.1          9708491        318    30529.8    19672.5       231    2912910     165759.9  cudaMemcpyAsync                  
+      1.1          9310342        324    28735.6    24712.0     14187     121802      13531.9  cudaEventRecord                  
+      0.8          6708336         53   126572.4   124917.0     15489    1607392     221091.8  cuModuleUnload                   
+      0.8          6413527         44   145762.0     5165.0      4198    6160597     927860.0  cudaMallocAsync_v11020           
+      0.6          5453928        300    18179.8    11622.0       962     191504      26774.7  cuLaunchKernelEx                 
+      0.6          5210433          4  1302608.3  1276308.0   1086263    1571554     218642.3  cudaGraphInstantiate_v12000      
+      0.5          4156928         32   129904.0   154543.5      3787     432151     128311.4  cudaMalloc                       
+      0.5          3905810         12   325484.2    15765.0      5651     841528     392431.2  cudaHostAlloc                    
+      0.4          3535670        160    22097.9    17929.0      1543     150326      22931.0  cudaMemcpy2DAsync                
+      0.4          3086472         12   257206.0    30017.5      7805     708606     309922.7  cudaFreeHost                     
+      0.2          2111410          9   234601.1   122523.0     83438    1092324     325111.0  cuModuleLoadFatBinary            
+      0.2          1932038         93    20774.6    19868.0       331     105861      20514.3  cudaMemsetAsync                  
+      0.2          1903653       1212     1570.7      892.0       741      93617       4911.4  cudaEventCreateWithFlags         
+      0.2          1399683       1220     1147.3      792.0       611     219567       7131.1  cudaEventDestroy                 
+      0.2          1310440         44    29782.7     1518.0      1322    1215488     182917.5  cudaDeviceSynchronize            
+      0.1           875253          4   218813.3   223199.0    186785     242070      26190.3  cudaGraphExecDestroy_v10000      
+      0.0           278540          4    69635.0    69748.0     64963      74081       3757.4  cudaGraphDestroy_v10000          
+      0.0           227152         68     3340.5     2906.0      2013      16661       2119.3  cudaStreamWaitEvent              
+      0.0           156096        446      350.0      281.0       140       4359        318.3  cuGetProcAddress_v2              
+      0.0            92617          7    13231.0     6532.0      5902      47821      15369.6  cudaStreamCreate                 
+      0.0            75622         11     6874.7     7314.0      2194      12434       3904.1  cudaStreamDestroy                
+      0.0            64193          4    16048.3     7033.5      6633      43493      18297.6  cudaStreamCreateWithFlags        
+      0.0            64072          4    16018.0    14913.0      5932      28314      10514.6  cudaStreamBeginCapture_v10000    
+      0.0            33003          1    33003.0    33003.0     33003      33003          0.0  cuCtxSynchronize                 
+      0.0            31340          1    31340.0    31340.0     31340      31340          0.0  cudaMemGetInfo                   
+      0.0            28304          4     7076.0     5611.0      5049      12033       3315.8  cudaStreamEndCapture_v10000      
+      0.0            18696          8     2337.0     2003.5      1083       5510       1496.0  cudaEventCreate                  
+      0.0            10261          6     1710.2      376.0       210       8487       3322.2  cuModuleGetLoadingMode           
+      0.0             8987          1     8987.0     8987.0      8987       8987          0.0  cudaFreeAsync_v11020             
+      0.0             4609          1     4609.0     4609.0      4609       4609          0.0  cuInit                           
+      0.0             2505          1     2505.0     2505.0      2505       2505          0.0  cudaGetDeviceProperties_v2_v12000
+      0.0             1192          2      596.0      596.0       571        621         35.4  cuDeviceGetLuid                  
+
+[5/7] Executing 'cuda_gpu_kern_sum' stats report
+[6/7] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)            Operation           
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ------------------------------
+     83.0          7925515     17  466206.8  419686.0    415878   1223856     195247.0  [CUDA memcpy Host-to-Device]  
+     11.3          1079023    284    3799.4    1984.0      1280     15456       3282.8  [CUDA memcpy Device-to-Device]
+      5.0           481256     63    7639.0    1344.0       320     92481      22386.1  [CUDA memset]                 
+      0.7            62113     32    1941.0    1536.0      1184      9024       1468.0  [CUDA memcpy Device-to-Host]  
+
+[7/7] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)            Operation           
+ ----------  -----  --------  --------  --------  --------  -----------  ------------------------------
+     78.976     63     1.254     0.010     0.000    17.254        4.228  [CUDA memset]                 
+     52.246     17     3.073     2.765     2.765     8.009        1.272  [CUDA memcpy Host-to-Device]  
+     52.204    284     0.184     0.102     0.003     0.819        0.218  [CUDA memcpy Device-to-Device]
+      0.033     32     0.001     0.001     0.000     0.002        0.001  [CUDA memcpy Device-to-Host]  
+
+Generated:
+    D:\projects\CUDA-Accelerated Smart Waste Sorting System\profiles/cuda_graph.nsys-rep
+    D:\projects\CUDA-Accelerated Smart Waste Sorting System\profiles/cuda_graph.sqlite

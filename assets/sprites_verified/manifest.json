@@ -1,0 +1,30 @@
+[
+  {
+    "class": "PET_PLASTIC",
+    "coco_id": 39,
+    "source_file": "coco128-seg/000000000142.jpg#obj0",
+    "sprite_file": "pet_plastic_1.png",
+    "verified_conf": 0.6218
+  },
+  {
+    "class": "PET_PLASTIC",
+    "coco_id": 39,
+    "source_file": "coco128-seg/000000000283.jpg#obj0",
+    "sprite_file": "pet_plastic_2.png",
+    "verified_conf": 0.5803
+  },
+  {
+    "class": "GLASS",
+    "coco_id": 40,
+    "source_file": "coco128-seg/000000000283.jpg#obj4",
+    "sprite_file": "glass_1.png",
+    "verified_conf": 0.8195
+  },
+  {
+    "class": "GLASS",
+    "coco_id": 40,
+    "source_file": "coco128-seg/000000000308.jpg#obj5",
+    "sprite_file": "glass_2.png",
+    "verified_conf": 0.6781
+  }
+]

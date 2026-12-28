@@ -1,0 +1,59 @@
+{
+  "dataset": {
+    "num_cams": 4,
+    "num_frames_per_cam": 120,
+    "total_frames": 480,
+    "resolution": "1280x720"
+  },
+  "pytorch_cpu_fp32_b1": {
+    "device": "cpu",
+    "batch_size": 1,
+    "measured_batches": 36,
+    "fps": 9.06,
+    "latency_ms": {
+      "mean": 110.378,
+      "p50": 108.237,
+      "p95": 122.81,
+      "p99": 145.974
+    },
+    "stage_mean_ms": {
+      "preprocess_cpu": 11.211,
+      "inference": 98.836,
+      "postprocess_cpu": 0.331
+    }
+  },
+  "pytorch_gpu_fp32_b1": {
+    "device": "cuda",
+    "batch_size": 1,
+    "measured_batches": 464,
+    "fps": 23.1,
+    "latency_ms": {
+      "mean": 43.295,
+      "p50": 41.032,
+      "p95": 59.006,
+      "p99": 65.258
+    },
+    "stage_mean_ms": {
+      "preprocess_cpu": 11.162,
+      "inference": 31.118,
+      "postprocess_cpu": 1.014
+    }
+  },
+  "pytorch_gpu_fp32_b4": {
+    "device": "cuda",
+    "batch_size": 4,
+    "measured_batches": 112,
+    "fps": 47.54,
+    "latency_ms": {
+      "mean": 84.139,
+      "p50": 80.678,
+      "p95": 102.561,
+      "p99": 111.205
+    },
+    "stage_mean_ms": {
+      "preprocess_cpu": 47.11,
+      "inference": 33.936,
+      "postprocess_cpu": 3.092
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "mode": "sync_pageable",
+  "engine": "models/yolov8n_b1_fp16.engine",
+  "batch_size": 1,
+  "total_frames": 480,
+  "wall_time_ms": 2302.057,
+  "fps": 208.509,
+  "latency_ms": {
+    "mean": 4.789,
+    "p50": 4.649,
+    "p95": 5.405,
+    "p99": 6.585
+  },
+  "timestep_wall_ms": {
+    "mean": 19.183,
+    "p50": 18.692,
+    "p95": 21.308,
+    "p99": 26.087
+  },
+  "vram_used_mib": 864.450,
+  "diverter_triggers": 68,
+  "sla_pass_rate_pct": 100.000
+}

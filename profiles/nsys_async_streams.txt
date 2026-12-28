@@ -1,0 +1,177 @@
+﻿Collecting data...
+Generating 'C:\Users\pkbros\AppData\Local\Temp\nsys-report-f134.qdstrm'
+
+[1/7] [0%                          ] async_streams.nsys-rep
+[1/7] [0%                          ] async_streams.nsys-rep
+[1/7] [10%                         ] async_streams.nsys-rep
+[1/7] [===22%                      ] async_streams.nsys-rep
+[1/7] [======35%                   ] async_streams.nsys-rep
+[1/7] [==========48%               ] async_streams.nsys-rep
+[1/7] [==============61%           ] async_streams.nsys-rep
+[1/7] [==============64%           ] async_streams.nsys-rep
+[1/7] [==================75%       ] async_streams.nsys-rep
+[1/7] [========================100%] async_streams.nsys-rep
+[1/7] [========================100%] async_streams.nsys-rep
+
+[2/7] [0%                          ] async_streams.sqlite
+[2/7] [1%                          ] async_streams.sqlite
+[2/7] [2%                          ] async_streams.sqlite
+[2/7] [3%                          ] async_streams.sqlite
+[2/7] [4%                          ] async_streams.sqlite
+[2/7] [5%                          ] async_streams.sqlite
+[2/7] [6%                          ] async_streams.sqlite
+[2/7] [7%                          ] async_streams.sqlite
+[2/7] [8%                          ] async_streams.sqlite
+[2/7] [9%                          ] async_streams.sqlite
+[2/7] [10%                         ] async_streams.sqlite
+[2/7] [11%                         ] async_streams.sqlite
+[2/7] [12%                         ] async_streams.sqlite
+[2/7] [13%                         ] async_streams.sqlite
+[2/7] [14%                         ] async_streams.sqlite
+[2/7] [=15%                        ] async_streams.sqlite
+[2/7] [=16%                        ] async_streams.sqlite
+[2/7] [=17%                        ] async_streams.sqlite
+[2/7] [==18%                       ] async_streams.sqlite
+[2/7] [==19%                       ] async_streams.sqlite
+[2/7] [==20%                       ] async_streams.sqlite
+[2/7] [==21%                       ] async_streams.sqlite
+[2/7] [===22%                      ] async_streams.sqlite
+[2/7] [===23%                      ] async_streams.sqlite
+[2/7] [===24%                      ] async_streams.sqlite
+[2/7] [====25%                     ] async_streams.sqlite
+[2/7] [====26%                     ] async_streams.sqlite
+[2/7] [====27%                     ] async_streams.sqlite
+[2/7] [====28%                     ] async_streams.sqlite
+[2/7] [=====29%                    ] async_streams.sqlite
+[2/7] [=====30%                    ] async_streams.sqlite
+[2/7] [=====31%                    ] async_streams.sqlite
+[2/7] [=====32%                    ] async_streams.sqlite
+[2/7] [======33%                   ] async_streams.sqlite
+[2/7] [======34%                   ] async_streams.sqlite
+[2/7] [======35%                   ] async_streams.sqlite
+[2/7] [=======36%                  ] async_streams.sqlite
+[2/7] [=======37%                  ] async_streams.sqlite
+[2/7] [=======38%                  ] async_streams.sqlite
+[2/7] [=======39%                  ] async_streams.sqlite
+[2/7] [========40%                 ] async_streams.sqlite
+[2/7] [========41%                 ] async_streams.sqlite
+[2/7] [========42%                 ] async_streams.sqlite
+[2/7] [=========43%                ] async_streams.sqlite
+[2/7] [=========44%                ] async_streams.sqlite
+[2/7] [=========45%                ] async_streams.sqlite
+[2/7] [=========46%                ] async_streams.sqlite
+[2/7] [==========47%               ] async_streams.sqlite
+[2/7] [==========48%               ] async_streams.sqlite
+[2/7] [==========49%               ] async_streams.sqlite
+[2/7] [===========50%              ] async_streams.sqlite
+[2/7] [===========51%              ] async_streams.sqlite
+[2/7] [===========52%              ] async_streams.sqlite
+[2/7] [===========53%              ] async_streams.sqlite
+[2/7] [============54%             ] async_streams.sqlite
+[2/7] [============55%             ] async_streams.sqlite
+[2/7] [============56%             ] async_streams.sqlite
+[2/7] [============57%             ] async_streams.sqlite
+[2/7] [=============58%            ] async_streams.sqlite
+[2/7] [=============59%            ] async_streams.sqlite
+[2/7] [=============60%            ] async_streams.sqlite
+[2/7] [==============61%           ] async_streams.sqlite
+[2/7] [==============62%           ] async_streams.sqlite
+[2/7] [==============63%           ] async_streams.sqlite
+[2/7] [==============64%           ] async_streams.sqlite
+[2/7] [===============65%          ] async_streams.sqlite
+[2/7] [===============66%          ] async_streams.sqlite
+[2/7] [===============67%          ] async_streams.sqlite
+[2/7] [================68%         ] async_streams.sqlite
+[2/7] [================69%         ] async_streams.sqlite
+[2/7] [================70%         ] async_streams.sqlite
+[2/7] [================71%         ] async_streams.sqlite
+[2/7] [=================72%        ] async_streams.sqlite
+[2/7] [=================73%        ] async_streams.sqlite
+[2/7] [=================74%        ] async_streams.sqlite
+[2/7] [==================75%       ] async_streams.sqlite
+[2/7] [==================76%       ] async_streams.sqlite
+[2/7] [==================77%       ] async_streams.sqlite
+[2/7] [==================78%       ] async_streams.sqlite
+[2/7] [===================79%      ] async_streams.sqlite
+[2/7] [===================80%      ] async_streams.sqlite
+[2/7] [===================81%      ] async_streams.sqlite
+[2/7] [===================82%      ] async_streams.sqlite
+[2/7] [====================83%     ] async_streams.sqlite
+[2/7] [====================84%     ] async_streams.sqlite
+[2/7] [====================85%     ] async_streams.sqlite
+[2/7] [=====================86%    ] async_streams.sqlite
+[2/7] [=====================87%    ] async_streams.sqlite
+[2/7] [=====================88%    ] async_streams.sqlite
+[2/7] [=====================89%    ] async_streams.sqlite
+[2/7] [======================90%   ] async_streams.sqlite
+[2/7] [======================91%   ] async_streams.sqlite
+[2/7] [======================92%   ] async_streams.sqlite
+[2/7] [=======================93%  ] async_streams.sqlite
+[2/7] [=======================94%  ] async_streams.sqlite
+[2/7] [=======================95%  ] async_streams.sqlite
+[2/7] [=======================96%  ] async_streams.sqlite
+[2/7] [========================97% ] async_streams.sqlite
+[2/7] [========================98% ] async_streams.sqlite
+[2/7] [========================99% ] async_streams.sqlite
+[2/7] [========================100%] async_streams.sqlite
+[2/7] [========================100%] async_streams.sqlite
+[3/7] Executing 'nvtx_sum' stats report
+[4/7] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls  Avg (ns)   Med (ns)  Min (ns)  Max (ns)   StdDev (ns)                Name               
+ --------  ---------------  ---------  ---------  --------  --------  ---------  -----------  ---------------------------------
+     35.9        273321862       9399    29079.9   14097.0      9839   26309904     392041.6  cudaLaunchKernel                 
+     23.1        175772874       9360    18779.2   12604.0      8877     316832      21702.5  cuLaunchKernel                   
+     15.1        114992775         81  1419663.9    2164.0      1062  110485089   12270311.9  cudaFree                         
+      6.0         45825676       2160    21215.6   13475.0      8687     202484      24480.7  cuLaunchKernelEx                 
+      4.1         31261350       1152    27136.6   19712.5     12875     186083      22372.3  cudaMemcpy2DAsync                
+      3.4         25484725         44   579198.3  697504.5    130868    1254352     303434.4  cuModuleLoadData                 
+      3.2         24499576        143   171325.7   10259.0      2094    3729612     643825.6  cudaStreamSynchronize            
+      2.5         19158187        690    27765.5   21390.0       230    2839742     112191.8  cudaMemcpyAsync                  
+      1.4         10598592        324    32711.7   27251.5     15339     248913      27761.5  cudaEventRecord                  
+      1.0          7815005         32   244218.9  151573.0      3897    2209986     428364.6  cudaMalloc                       
+      0.8          6307274         44   143347.1    5470.5      4258    6039758     909592.5  cudaMallocAsync_v11020           
+      0.8          6253432         53   117989.3  124276.0     15429     976033     148887.6  cuModuleUnload                   
+      0.7          5048617        217    23265.5   18074.0       340     123785      18825.4  cudaMemsetAsync                  
+      0.5          3989895         12   332491.3   12588.5      5540     930176     409245.1  cudaHostAlloc                    
+      0.4          2853255         12   237771.3   26761.0      7865     663610     283094.3  cudaFreeHost                     
+      0.2          1896481          9   210720.1  123394.0     69732     890942     261304.6  cuModuleLoadFatBinary            
+      0.2          1769620         44    40218.6    1522.5      1343    1672115     251749.0  cudaDeviceSynchronize            
+      0.2          1680781       1212     1386.8     902.0       741      63931       3591.0  cudaEventCreateWithFlags         
+      0.1          1071174       1220      878.0     782.0       611      13095        490.2  cudaEventDestroy                 
+      0.0           235310         68     3460.4    2965.5      2074      16000       2109.0  cudaStreamWaitEvent              
+      0.0           168336        446      377.4     281.0       140       4388        415.1  cuGetProcAddress_v2              
+      0.0           125209          7    17887.0    7484.0      6643      78339      26673.0  cudaStreamCreate                 
+      0.0            79593         11     7235.7    7123.0      1713      14538       4550.4  cudaStreamDestroy                
+      0.0            70522          4    17630.5    8025.0      7794      46678      19365.6  cudaStreamCreateWithFlags        
+      0.0            24997          1    24997.0   24997.0     24997      24997          0.0  cudaMemGetInfo                   
+      0.0            21000          1    21000.0   21000.0     21000      21000          0.0  cuCtxSynchronize                 
+      0.0            20830          8     2603.8    2174.0      1133       6542       1845.7  cudaEventCreate                  
+      0.0            10158          6     1693.0     390.5       220       8325       3249.9  cuModuleGetLoadingMode           
+      0.0             8737          1     8737.0    8737.0      8737       8737          0.0  cudaFreeAsync_v11020             
+      0.0             5520          1     5520.0    5520.0      5520       5520          0.0  cuInit                           
+      0.0             2465          1     2465.0    2465.0      2465       2465          0.0  cudaGetDeviceProperties_v2_v12000
+      0.0             1282          2      641.0     641.0       601        681         56.6  cuDeviceGetLuid                  
+
+[5/7] Executing 'cuda_gpu_kern_sum' stats report
+[6/7] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)            Operation           
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ------------------------------
+     89.3         61253664    145  422439.1  416582.0    415654   1225456      67157.1  [CUDA memcpy Host-to-Device]  
+      9.2          6291386   1308    4809.9    4064.0      1280     16672       3158.1  [CUDA memcpy Device-to-Device]
+      0.8           516105    191    2702.1     288.0       224     92546      13256.1  [CUDA memset]                 
+      0.7           493769    288    1714.5    1568.0      1184      9057        581.1  [CUDA memcpy Device-to-Host]  
+
+[7/7] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)            Operation           
+ ----------  -----  --------  --------  --------  --------  -----------  ------------------------------
+    406.140    145     2.801     2.765     2.765     8.009        0.436  [CUDA memcpy Host-to-Device]  
+    406.098   1308     0.310     0.205     0.003     0.819        0.223  [CUDA memcpy Device-to-Device]
+     78.977    191     0.413     0.000     0.000    17.254        2.486  [CUDA memset]                 
+      0.295    288     0.001     0.001     0.000     0.002        0.001  [CUDA memcpy Device-to-Host]  
+
+Generated:
+    D:\projects\CUDA-Accelerated Smart Waste Sorting System\profiles/async_streams.nsys-rep
+    D:\projects\CUDA-Accelerated Smart Waste Sorting System\profiles/async_streams.sqlite

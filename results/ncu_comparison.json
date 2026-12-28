@@ -1,0 +1,144 @@
+{
+  "v1_naive": {
+    "preprocess_v1_naive_kernel": {
+      "DRAM Throughput": {
+        "value": 87.41,
+        "unit": "%"
+      },
+      "Duration": {
+        "value": 79808.0,
+        "unit": "ns"
+      },
+      "Compute (SM) Throughput": {
+        "value": 42.14,
+        "unit": "%"
+      },
+      "L1/TEX Hit Rate": {
+        "value": 38.83,
+        "unit": "%"
+      },
+      "L2 Hit Rate": {
+        "value": 47.79,
+        "unit": "%"
+      },
+      "Registers Per Thread": {
+        "value": 22.0,
+        "unit": "register/thread"
+      },
+      "Theoretical Occupancy": {
+        "value": 100.0,
+        "unit": "%"
+      },
+      "Achieved Occupancy": {
+        "value": 81.11,
+        "unit": "%"
+      }
+    }
+  },
+  "v2_fused": {
+    "preprocess_v2_fused_kernel": {
+      "DRAM Throughput": {
+        "value": 86.91,
+        "unit": "%"
+      },
+      "Duration": {
+        "value": 43648.0,
+        "unit": "ns"
+      },
+      "Compute (SM) Throughput": {
+        "value": 43.32,
+        "unit": "%"
+      },
+      "L1/TEX Hit Rate": {
+        "value": 64.29,
+        "unit": "%"
+      },
+      "L2 Hit Rate": {
+        "value": 64.01,
+        "unit": "%"
+      },
+      "Registers Per Thread": {
+        "value": 37.0,
+        "unit": "register/thread"
+      },
+      "Theoretical Occupancy": {
+        "value": 100.0,
+        "unit": "%"
+      },
+      "Achieved Occupancy": {
+        "value": 83.78,
+        "unit": "%"
+      }
+    }
+  },
+  "postprocess": {
+    "decode_yolov8_kernel": {
+      "DRAM Throughput": {
+        "value": 90.86,
+        "unit": "%"
+      },
+      "Duration": {
+        "value": 21536.0,
+        "unit": "ns"
+      },
+      "Compute (SM) Throughput": {
+        "value": 12.25,
+        "unit": "%"
+      },
+      "L1/TEX Hit Rate": {
+        "value": 0.11,
+        "unit": "%"
+      },
+      "L2 Hit Rate": {
+        "value": 0.68,
+        "unit": "%"
+      },
+      "Registers Per Thread": {
+        "value": 50.0,
+        "unit": "register/thread"
+      },
+      "Theoretical Occupancy": {
+        "value": 100.0,
+        "unit": "%"
+      },
+      "Achieved Occupancy": {
+        "value": 50.27,
+        "unit": "%"
+      }
+    },
+    "gpu_nms_kernel": {
+      "DRAM Throughput": {
+        "value": 0.3,
+        "unit": "%"
+      },
+      "Duration": {
+        "value": 15136.0,
+        "unit": "ns"
+      },
+      "Compute (SM) Throughput": {
+        "value": 0.65,
+        "unit": "%"
+      },
+      "L1/TEX Hit Rate": {
+        "value": 75.73,
+        "unit": "%"
+      },
+      "L2 Hit Rate": {
+        "value": 61.14,
+        "unit": "%"
+      },
+      "Registers Per Thread": {
+        "value": 33.0,
+        "unit": "register/thread"
+      },
+      "Theoretical Occupancy": {
+        "value": 25.0,
+        "unit": "%"
+      },
+      "Achieved Occupancy": {
+        "value": 19.77,
+        "unit": "%"
+      }
+    }
+  }
+}

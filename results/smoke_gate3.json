@@ -1,0 +1,17 @@
+{
+  "mode": "sync_pinned",
+  "engine": "models/yolov8n_b1_fp16.engine",
+  "batch_size": 1,
+  "total_frames": 32,
+  "wall_time_ms": 167.663,
+  "fps": 190.859,
+  "latency_ms": {
+    "mean": 5.231,
+    "p50": 5.186,
+    "p95": 5.402,
+    "p99": 5.931
+  },
+  "vram_used_mib": 864.450,
+  "diverter_triggers": 4,
+  "sla_pass_rate_pct": 100.000
+}
